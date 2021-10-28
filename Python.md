@@ -4,9 +4,7 @@
 
 # Mergesort
 
-
-
-````def mergeSort(myList):
+```def mergeSort(myList):
     if len(myList) > 1:
         mid=len(myList) // 2
         left=myList[:mid]
@@ -23,3 +21,19 @@
                 myList[k]=left[i]
 
                 i+=1
+            else:
+                myList[k]=right[j]
+                j+=1
+            k+=1
+
+        while i < len(left):
+            myList[k]=left[i]
+            i+=1
+            k+=1
+
+        while j < len(right):
+            myList[k]=right[j]
+            j+=1
+            k+=1
+
+
