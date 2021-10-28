@@ -1,4 +1,4 @@
-# Mergesort
+
 
 ````def mergeSort(myList):
     if len(myList) > 1:
