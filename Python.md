@@ -2,6 +2,9 @@
     integer_list = [ float(x) for x in input().split(" ")]
     print(integer_list)
 
+# map input
+    a, b, c = map(int, input.split())
+
 # Mergesort
 
 ```def mergeSort(myList):
